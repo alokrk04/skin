@@ -292,3 +292,19 @@ This project uses skin lesion datasets including:
 **Last Updated**: November 26, 2025
 **Version**: 1.0.0
 
+
+
+---
+
+## Validation and engineering roadmap
+
+Provide class-wise recall, precision, confusion matrix and dataset provenance; state clearly this is not a clinical diagnostic device.
+
+The items below are planned improvements, **not completed or verified results**.
+
+- [ ] Test setup in a clean environment and document exact run commands.
+- [ ] Add automated tests for core behavior and common errors.
+- [ ] Document dataset/source provenance and representative sample output.
+- [ ] Publish reproducible evaluation metrics or explain why they are not applicable.
+- [ ] Add a screenshot or demo and document limitations.
+- [ ] Keep secrets and generated artifacts out of version control.
